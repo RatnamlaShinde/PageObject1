@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HolidaySuite">
+    <test name="HolidayFlow">
+        <classes>
+            <class name="TestCases.EntityPage2Test">
+                <methods>
+                     <include name="Testpremethod"></include>
+                   <include name="testexcelipmort"></include>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
